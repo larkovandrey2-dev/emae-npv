@@ -1,9 +1,8 @@
 .git
-.engine
 .runtime
+.engine
 .venv
-**/node_modules
-**/dist
+**/.venv
 **/__pycache__
 **/.pytest_cache
-*.log
+**/.ruff_cache
